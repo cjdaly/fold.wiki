@@ -2,7 +2,7 @@
 
 ![Marshall 1](images/fold-Thing-Marshall-1.jpg)
 
-#### Hardware
+#### hardware
 
 * [Raspberry Pi 2](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) (ARM7, 4 cores, 1GB RAM) mainboard
 * [ODROID-Show2](http://ameridroid.com/products/odroid-show-2) LCD display
