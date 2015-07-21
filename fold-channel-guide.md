@@ -1,9 +1,13 @@
+Channels are the primary unit of extensibility in fold.  Each channel is allocated resources:
+
+* HTTP traffic (e.g. channel `thing` receives traffic to `/fold/thing/...`)
+* Neo4j entry point ("channel node") for leveraging persistent graph
+* Filesystem space under Eclipse runtime workspace
+
 ### channel guide
-
-
 
 * `fold` - core fold functionality
 * `plot` - bridge to gnuplot for charting data
 * `thing` - details about this internet Thing
 * `times` - time index data structure
-* [vitals](channel-vitals) - records vital sign information (including sensor data)
+* [`vitals`](channel-vitals) - records vital sign information (including sensor data)
