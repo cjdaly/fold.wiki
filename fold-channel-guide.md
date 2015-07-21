@@ -2,7 +2,7 @@ Channels are the primary unit of extensibility in fold.  Each channel is allocat
 
 * HTTP traffic (e.g. channel `thing` receives traffic to `/fold/thing/...`)
 * Neo4j entry point ("channel node") for leveraging persistent graph
-* Filesystem space under Eclipse runtime workspace
+* Filesystem space under Eclipse runtime workspace ("channel project")
 
 ### channel guide
 
