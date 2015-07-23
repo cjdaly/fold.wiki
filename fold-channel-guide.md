@@ -7,6 +7,7 @@ Channels are the primary unit of extensibility in fold.  Each channel is allocat
 ### channel guide
 
 * `fold` - core fold functionality
+* `graph` - bridge to graphviz for diagramming nodes and relationships
 * `plot` - bridge to gnuplot for charting data
 * `thing` - details about this internet Thing
 * `times` - time index data structure
