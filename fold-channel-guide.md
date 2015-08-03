@@ -7,7 +7,8 @@ Channels are the primary unit of extensibility in fold.  Each channel is allocat
 
 ### channel guide
 
-* `fold` - core fold functionality
+* `chatter` - records short text messages and related metadata
+* `fold` - scans LAN for other fold Things
 * `graph` - bridge to graphviz for diagramming nodes and relationships
 * `plot` - bridge to gnuplot for charting data
 * `thing` - details about this internet Thing
