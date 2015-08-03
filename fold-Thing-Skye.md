@@ -4,7 +4,9 @@
 
 #### hardware
 
-* [ODROID-U3](http://ameridroid.com/products/odroid-u3) (ARM7, 4 cores, 2GB RAM) mainboard
+* [ODROID-U3](http://ameridroid.com/products/odroid-u3) mainboard
+  * ARM7, 4 cores, 2GB RAM
+  * running Ubuntu 14.04
 * [ODROID-Show2](http://ameridroid.com/products/odroid-show-2) LCD display
 * [UPS2-U3](http://ameridroid.com/products/ups2-u3) battery pack
 
