@@ -6,7 +6,7 @@
 
 #### generating and running a channel extension plugin
 
-![Eclipse plugin export dialog](images/fold-extension-plugun-export.png)
+![Eclipse plugin export dialog](images/fold-extension-plugin-export.png)
 
 #### generating fold-runtime eclipse dir
 
