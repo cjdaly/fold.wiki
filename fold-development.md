@@ -6,6 +6,8 @@
 
 #### generating and running a channel extension plugin
 
+Examine the code for other channel plugins and copy the basic structure.  Use the Eclipse export wizard to export `Deployable plug-ins and fragments` and then generate (or later copy the `.jar` file into) the `~/fold-runtime/extend/plugins` directory.
+
 ![Eclipse plugin export dialog](images/fold-extension-plugin-export.png)
 
 #### generating fold-runtime eclipse dir
