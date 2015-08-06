@@ -4,6 +4,9 @@
 * currently developing on Ubuntu 14-04 (x86) 
 * using Eclipse 4.4.2
 
+#### generating and running a channel extension plugin
+
+![Eclipse plugin export dialog](images/fold-extension-plugun-export.png)
 
 #### generating fold-runtime eclipse dir
 
