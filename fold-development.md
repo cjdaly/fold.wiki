@@ -10,7 +10,7 @@ Examine the code for other channel plugins and copy the basic structure.  Use th
 
 ![Eclipse plugin export dialog](images/fold-extension-plugin-export.png)
 
-After extension `.jar`s have been generated or copied into  `~/fold-runtime/extend/plugins`, run `./fold.sh extend` to create an Eclipse `bundles.info` file that merges the fold base with the extension plugins.
+After extension `.jar` files have been generated or copied into  `~/fold-runtime/extend/plugins`, run `./fold.sh extend` to create an Eclipse `bundles.info` file that merges the fold base with the extension plugins.
 
 #### generating the fold-runtime eclipse directory
 
