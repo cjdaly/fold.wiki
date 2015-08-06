@@ -1,7 +1,7 @@
 
 ### development notes
 
-* currently developing on Ubuntu 14-04 (x86) 
+* currently developing on Ubuntu 14-04 (x86-64) 
 * using Eclipse 4.4.2
 
 #### generating and hosting a channel extension plugin
