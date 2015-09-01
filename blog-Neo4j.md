@@ -10,6 +10,6 @@ Below is another snapshot of data from the day after the storm.  In the summer, 
 
 All of the data used to generate these charts was captured and stored in Neo4j running on Raspberry Pi 2 and similar (ARM7) hardware in my house.
 
-![time tree](images/rockSensors/rockSensorTimeTree.png)
-
 ![Things](images/rockSensors/Show2-barometer.jpg)
+
+![time tree](images/rockSensors/rockSensorTimeTree.png)
