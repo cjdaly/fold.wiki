@@ -4,11 +4,9 @@ Last weekend a big wind and rain storm rolled through northwestern Oregon, where
 
 ![barometer](images/rockSensors/rockBarometer.png)
 
-Here is another snapshot of data from the day after the storm:
+Below is another snapshot of data from the day after the storm.  In the summer, when the air conditioner kicks on, I see sawtooth patterns like this as the AC drives the temperature down and then it drifts slowly upward.  The Thing that captured this data is several rooms distant from the thermostat that controls the AC and I think this somehow explains the descending pattern of peaks and valleys in the late afternoon.
 
 ![barometer](images/rockSensors/rockTemperature1.png)
-
-In the summer, when the air conditioner kicks on, I see sawtooth patterns like this as the AC drives the temperature down and then it drifts slowly upward.  The Thing that captured this data is several rooms distant from the thermostat that controls the AC and I think this somehow explains the descending pattern of peaks and valleys in the late afternoon.
 
 ![time tree](images/rockSensors/rockSensorTimeTree.png)
 
