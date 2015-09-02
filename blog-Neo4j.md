@@ -12,7 +12,7 @@ All of the data used to generate these charts was captured and stored in Neo4j r
 
 ...
 
-A little over a year ago, I met Michael Hunger at OSCON 2014 and chatted about my [IoT](https://github.com/cjdaly/napkin/wiki/Server-with-serial-client-bone2-cerbee1) [experiments](https://github.com/cjdaly/napkin/wiki/Server-with-serial-client-bone3-cerb3) with Neo4j.  He encouraged me to write a guest post on the Neo4j blog.  Now, after a complete rewrite of my IoT hub(?) software, I am finally writing this blog. :-)
+A little over a year ago, I met Michael Hunger at OSCON 2014 and chatted about my [IoT](https://github.com/cjdaly/napkin/wiki/Server-with-serial-client-bone2-cerbee1) [experiments](https://github.com/cjdaly/napkin/wiki/Server-with-serial-client-bone3-cerb3) with Neo4j.  He encouraged me to write a guest post on the Neo4j blog.  Now, after a complete rewrite of my IoT hub software, I am finally writing this blog. :-)
 
 ![Things](images/rockSensors/Show2-barometer.jpg)
 
