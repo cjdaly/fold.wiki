@@ -6,15 +6,15 @@ Last weekend a big wind and rain storm rolled through northwestern Oregon, where
 
 Below is another snapshot of data from the day after the storm.  In the summer, when the air conditioner kicks on, I see sawtooth patterns like this as the AC drives the temperature down and then it drifts slowly upward.  The Thing that captured this data is several rooms distant from the thermostat that controls the AC and I think this somehow explains the descending pattern of peaks and valleys in the late afternoon.
 
-![barometer](images/rockSensors/rockTemperature1.png)
+![temperature](images/rockSensors/rockTemperature1.png)
 
 All of the data used to generate these charts was captured and stored in Neo4j running on Raspberry Pi 2 and similar (ARM7) hardware in my house.
-
-![Things](images/rockSensors/Show2-barometer.jpg)
 
 ...
 
 A little over a year ago, I met Michael Hunger at OSCON 2014 and chatted about my [IoT](https://github.com/cjdaly/napkin/wiki/Server-with-serial-client-bone2-cerbee1) [experiments](https://github.com/cjdaly/napkin/wiki/Server-with-serial-client-bone3-cerb3) with Neo4j.  He encouraged me to write a guest post on the Neo4j blog.  Now, after a complete rewrite of my IoT hub(?) software, I am finally writing this blog. :-)
+
+![Things](images/rockSensors/Show2-barometer.jpg)
 
 My new IoT project is called [fold](https://github.com/cjdaly/fold).  Fold is meant to explore an IoT counter-trend, which I call LAN-centric IoT.  The primary IoT trend (in my estimation) is Cloud-centric IoT, where IoT devices are managed by cloud services.  LAN-centric IoT assumes a handful (or so) of Raspberry Pi class machines on a LAN can act as a sort of home-scale cloud.
 
