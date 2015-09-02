@@ -12,4 +12,12 @@ All of the data used to generate these charts was captured and stored in Neo4j r
 
 ![Things](images/rockSensors/Show2-barometer.jpg)
 
+...
+
+A little over a year ago, I met Michael Hunger at OSCON 2014 and chatted about my [IoT](https://github.com/cjdaly/napkin/wiki/Server-with-serial-client-bone2-cerbee1) [experiments](https://github.com/cjdaly/napkin/wiki/Server-with-serial-client-bone3-cerb3) with Neo4j.  He encouraged me to write a guest post on the Neo4j blog.  Now, after a complete rewrite of my IoT hub(?) software, I am finally writing this blog. :-)
+
+My new IoT project is called [fold](https://github.com/cjdaly/fold).  Fold is meant to explore an IoT counter-trend, which I call LAN-centric IoT.  The primary IoT trend (in my estimation) is Cloud-centric IoT, where IoT devices are managed by cloud services.  LAN-centric IoT assumes a handful (or so) of Raspberry Pi class machines on a LAN can act as a sort of home-scale cloud.
+
+I recently joined several Neo4j slack groups and noticed discussion about [time trees](http://graphaware.com/neo4j/2014/08/20/graphaware-neo4j-timetree.html), which term I hadn't heard before even though I think I had already implemented one...  Anyway, fold uses a time tree to organize IoT sensor data as well as other events relevant to the Thing running fold.
+
 ![time tree](images/rockSensors/rockSensorTimeTree.png)
