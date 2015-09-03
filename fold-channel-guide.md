@@ -18,4 +18,4 @@ Channels are the primary unit of extensibility in fold.  Each channel is allocat
 
 ### extension channels
 
-Additional channels can be added to a fold installation, as Eclipse plugins.  This is described in the [development notes](https://github.com/cjdaly/fold/wiki/fold-development).
+Fold channels are packaged as Eclipse plugins.  Additional channels can be created and added to a fold installation as described in the [development notes](https://github.com/cjdaly/fold/wiki/fold-development).
