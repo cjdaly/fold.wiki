@@ -16,9 +16,9 @@ A little over a year ago, I met Michael Hunger at OSCON 2014 and chatted about m
 
 ![Things](images/rockSensors/Show2-barometer.jpg)
 
-My new project, [fold](https://github.com/cjdaly/fold), is meant to explore an IoT counter-trend which I call LAN-centric IoT.  The primary IoT trend (in my estimation) is Cloud-centric IoT, where IoT devices are managed by cloud services.  LAN-centric IoT assumes a handful of Raspberry Pi class machines on a LAN can act as a sort of home-scale cloud, keeping most of the networking and data local.  The charts above and the graph visualization below were created on the same Raspberry Pi class machines, using gnuplot and graphviz, instead of passing the data something like Google charts (a great service, but obviously Cloud-centric).
+My new project, [fold](https://github.com/cjdaly/fold), is meant to explore an IoT counter-trend which I call LAN-centric IoT.  The primary trend (in my estimation) is Cloud-centric IoT, where devices are managed by cloud services.  LAN-centric IoT assumes a handful of Raspberry Pi class machines on a LAN can act as a sort of home-scale cloud, keeping most of the networking and data local.  The charts above and the graph visualization below were created on the same Raspberry Pi class machines (using gnuplot and graphviz) instead of passing the data to something like Google charts (a great service, but obviously Cloud-centric).
 
-I recently joined several [Neo4j slack](https://neo4j-users.slack.com) groups and noticed discussion about [time trees](http://graphaware.com/neo4j/2014/08/20/graphaware-neo4j-timetree.html), which term I hadn't heard before even though I think I had already implemented one. :-)  Fold uses a variant of the time tree to organize IoT sensor data as well as other events relevant to the Thing running fold.
+I recently joined several [Neo4j slack](https://neo4j-users.slack.com) groups and noticed discussion about [time trees](http://graphaware.com/neo4j/2014/08/20/graphaware-neo4j-timetree.html).  Fold uses a variant of the time tree to organize IoT sensor data as well as other events relevant to the Thing running fold.
 
 ![time tree](images/rockSensors/rockSensorTimeTree.png)
 
