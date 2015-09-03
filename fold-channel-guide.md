@@ -14,3 +14,8 @@ Channels are the primary unit of extensibility in fold.  Each channel is allocat
 * `thing` - details about this internet Thing
 * `times` - time index data structure
 * [`vitals`](channel-vitals) - records vital sign information (including sensor data)
+
+
+### extension channels
+
+Additional channels can be added to a fold installation, as Eclipse plugins.  This is described in the [development notes](https://github.com/cjdaly/fold/wiki/fold-development).
