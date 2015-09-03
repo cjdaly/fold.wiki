@@ -24,4 +24,4 @@ I recently joined several [Neo4j slack](https://neo4j-users.slack.com) groups an
 
 Fold is very alpha-quality at this point.  It is a hobby project that I work on as time permits and as [Things](https://github.com/cjdaly/GuitarThing) accumulate in my house.  I think other Neo4j users might be interested in fold if you are exploring IoT (got rPi2?) and especially if you know Java and Eclipse.  It is easy to [extend fold](https://github.com/cjdaly/fold/wiki/fold-development) by creating a plugin with the fold [channel](https://github.com/cjdaly/fold/wiki/fold-channel-guide) extension-point.
 
-Thanks to Bryce for working with me on this guest blog submission!  I will watch the `share-your-project` Slack channel and try to answer questions anyone has about fold.
+Thanks to Bryce for working with me on this guest blog submission!  I will watch the [share-your-project](https://neo4j-users.slack.com/messages/share-your-project/) Slack channel and try to answer questions anyone has about fold.
