@@ -1,3 +1,5 @@
+_This is the draft for the [Neo4j Blog post](http://neo4j.com/blog/neo4j-on-raspberry-pi/)._
+
 #### Using Neo4j as an IoT data store on Raspberry Pi class hardware
 
 Last weekend a big wind and rain storm rolled through northwestern Oregon, where I live.   Normally I don't pay much attention to the barometer, but I was writing this blog post and noticed one of my Internet Things had captured the onset of the storm in the early morning hours of Saturday the 29th of August, 2015.
@@ -29,4 +31,3 @@ Thanks to Bryce for working with me on this guest blog submission!  I will watch
 ##### About Chris Daly, IoT Hobbyist
 
 [Chris Daly](https://github.com/cjdaly) lives near Portland, Oregon and works by day as a software engineer.  For the last several years he has pursued a hobby of [building](https://github.com/cjdaly/ShipsAtSea/wiki/Concept-and-Construction) and programming unique Internet [Things](https://github.com/cjdaly/GuitarThing).
-
