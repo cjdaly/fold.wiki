@@ -13,8 +13,5 @@
   * ARM7, 4 cores, 1GB RAM
   * running Ubuntu 14.04
 * [ODROID-Show2](http://ameridroid.com/products/odroid-show-2) LCD display
-
-![Rubble 2](images/fold-Thing-Rubble-2.jpg)
-
-![Rubble 3](images/fold-Thing-Rubble-3.jpg)
+  * WeatherBoard attached
 
