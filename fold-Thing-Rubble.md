@@ -14,4 +14,11 @@
   * running Ubuntu 14.04
 * [ODROID-Show2](http://ameridroid.com/products/odroid-show-2) LCD display
   * WeatherBoard attached
+* [D-Link DWL-P200](http://us.dlink.com/products/business-solutions/power-over-ethernet-adapter-kit/) single strand power over Ethernet
+
+##### behind the canvas
+
+![Rubble 5](images/fold-Thing-Rubble-5.jpg)
+
+![Rubble 6](images/fold-Thing-Rubble-6.jpg)
 
