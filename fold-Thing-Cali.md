@@ -8,7 +8,7 @@
   * ARM7, 4 cores, 1GB RAM
   * running standard [Raspbian download](https://www.raspberrypi.org/downloads)
 * [ODROID-Show2](http://ameridroid.com/products/odroid-show-2) LCD display
-  * WeatherBoard attached
+  * [WeatherBoard](http://ameridroid.com/products/weather-board) attached
 * [Adafruit passive POE cables](https://www.adafruit.com/products/435) single strand power over Ethernet
 
 #### construction pics
