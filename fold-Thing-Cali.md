@@ -1,6 +1,6 @@
 ## Cali
 
-![Rubble 1](images/fold-Thing-Cali-1.jpg)
+![Cali 1](images/fold-Thing-Cali-1.jpg)
 
 #### hardware
 
