@@ -1,6 +1,6 @@
 ## Cali
 
-![Cali 1](images/fold-Thing-Cali-1.jpg)
+![Cali 2](images/fold-Thing-Cali-2.jpg)
 
 #### hardware
 
@@ -12,3 +12,5 @@
 * [Adafruit passive POE cables](https://www.adafruit.com/products/435) single strand power over Ethernet
 
 #### construction pics
+
+![Cali 3](images/fold-Thing-Cali-3.jpg)
