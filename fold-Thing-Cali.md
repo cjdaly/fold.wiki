@@ -13,4 +13,6 @@
 
 #### construction pics
 
-![Cali 3](images/fold-Thing-Cali-3.jpg)
+![Cali painting](images/fold-Thing-Cali-3.jpg)
+
+![Cali reverse](images/fold-Thing-Cali-4.jpg)
