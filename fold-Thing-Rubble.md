@@ -15,6 +15,7 @@
 * [ODROID-Show2](http://ameridroid.com/products/odroid-show-2) LCD display
   * [WeatherBoard](http://ameridroid.com/products/weather-board) attached
 * [D-Link DWL-P200](http://us.dlink.com/products/business-solutions/power-over-ethernet-adapter-kit/) single strand power over Ethernet
+* legs from SeeedStudio [skeleton box](http://www.seeedstudio.com/depot/Skeleton-Box-10x7-p-1813.html)
 
 ##### behind the canvas
 
