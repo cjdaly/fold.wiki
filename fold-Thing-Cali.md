@@ -10,6 +10,7 @@
 * [ODROID-Show2](http://ameridroid.com/products/odroid-show-2) LCD display
   * [WeatherBoard](http://ameridroid.com/products/weather-board) attached
 * [Adafruit passive POE cables](https://www.adafruit.com/products/435) single strand power over Ethernet
+* arms and legs from SeeedStudio [skeleton box](http://www.seeedstudio.com/depot/Skeleton-Box-10x7-p-1813.html)
 
 #### construction pics
 
