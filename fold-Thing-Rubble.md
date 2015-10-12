@@ -1,10 +1,5 @@
 ## Rubble
 
-##### original look
-![Rubble 1](images/fold-Thing-Rubble-1.jpg)
-
-
-##### new look
 ![Rubble 4](images/fold-Thing-Rubble-4.jpg)
 
 #### hardware
@@ -23,3 +18,5 @@
 
 ![Rubble 6](images/fold-Thing-Rubble-6.jpg)
 
+##### original look
+![Rubble 1](images/fold-Thing-Rubble-1.jpg)
